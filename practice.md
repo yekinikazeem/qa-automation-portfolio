@@ -1,0 +1,2 @@
+- verify user can paste text
+- verify audio generate successfully
